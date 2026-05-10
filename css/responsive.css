@@ -1,0 +1,90 @@
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .cta-section {
+    text-align: center;
+  }
+
+  .social-box {
+    margin-top: 20px;
+  }
+
+  /* TRÁMITES ONLINE */
+  #accesos .row {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px 5px 15px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  #accesos .row::-webkit-scrollbar {
+    display: none;
+  }
+
+  #accesos .col-md-2 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 12px;
+    scroll-snap-align: center;
+  }
+
+  .access-card {
+    height: 100%;
+  }
+
+  /* NOTICIAS */
+  #municipio .col-lg-8 .row {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px 5px 15px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  #municipio .col-lg-8 .row::-webkit-scrollbar {
+    display: none;
+  }
+
+  #municipio .col-md-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 12px;
+    scroll-snap-align: center;
+  }
+
+  .news-card {
+    height: 100%;
+  }
+
+  .news-card img {
+    height: 180px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 992px) {
+  .topbar-wrap {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .top-links {
+    justify-content: center;
+  }
+}

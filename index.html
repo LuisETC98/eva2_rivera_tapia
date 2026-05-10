@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Municipalidad de Cholchol Avanza</title>
+  <link rel="icon" type="image/png" href="./assets/iconos/logo.png" />
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <!-- TOPBAR -->
+  <div class="topbar text-white py-2">
+    <div class="container d-flex justify-content-between align-items-center small flex-wrap topbar-wrap">
+      <div>
+        <i class="bi bi-clock"></i> Lunes a Viernes 08:30 - 14:00 hrs.
+      </div>
+
+      <div class="top-links d-flex gap-3 flex-wrap justify-content-center">
+        <a href="https://www.portaltransparencia.cl/PortalPdT/ingreso-sai-v2?idOrg=498" target="_blank"
+          class="text-white text-decoration-none">Solicitar Información</a>
+        <a href="https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU045"
+          target="_blank" class="text-white text-decoration-none">Transparencia Activa</a>
+        <a href="https://www.leylobby.gob.cl/instituciones/MU045" target="_blank"
+          class="text-white text-decoration-none">Plataforma Ley Lobby</a>
+      </div>
+      <div><i class="bi bi-telephone"></i> +452 734200</div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-custom shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="./assets/iconos/icono_navbar.png" alt="Logo" class="logo-navbar" />
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="menu" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#municipio">Municipio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Patrimonio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contacto">Contactos</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#">Webmail</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="overlay"></div>
+    <div class="container hero-content">
+      <h1>CHOLCHOL</h1>
+      <h3>AVANZA CONTIGO</h3>
+      <p>Trabajamos cada día por un futuro mejor para nuestra comuna.</p>
+
+      <div class="mt-4">
+        <a href="https://cholcholpagos.insico.cl/PermisoCirculacion" target="_blank" class="btn btn-success me-2"
+          aria-label="Pagos Online">
+          Pagos Online
+        </a>
+        <a href="#accesos" class="btn btn-light me-2" aria-label="Trámites">
+          Trámites
+        </a>
+        <a href="#contacto" class="btn btn-outline-light" aria-label="Contacto">
+          Contacto
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAMITES ONLINE -->
+  <section class="container my-5" id="accesos">
+    <h4 class="section-title">TRÁMITES ONLINE</h4>
+
+    <div class="row g-4 mt-3">
+      <div class="col-md-2">
+        <div class="card text-center p-3 access-card">
+          <i class="bi bi-car-front fs-1 text-success"></i>
+          <h6 class="mt-2">Permiso de Circulación</h6>
+          <a href="#">Ir al trámite →</a>
+        </div>
+      </div>
+
+      <div class="col-md-2">
+        <div class="card text-center p-3 access-card">
+          <i class="bi bi-shop fs-1 text-success"></i>
+          <h6 class="mt-2">Patentes</h6>
+          <a href="#">Ir al trámite →</a>
+        </div>
+      </div>
+
+      <div class="col-md-2">
+        <div class="card text-center p-3 access-card">
+          <i class="bi bi-mortarboard fs-1 text-success"></i>
+          <h6 class="mt-2">Becas</h6>
+          <a href="#">Ir al trámite →</a>
+        </div>
+      </div>
+
+      <div class="col-md-2">
+        <div class="card text-center p-3 access-card">
+          <i class="bi bi-hospital fs-1 text-success"></i>
+          <h6 class="mt-2">Hora Médica</h6>
+          <a href="#">Ir al trámite →</a>
+        </div>
+      </div>
+
+      <div class="col-md-2">
+        <div class="card text-center p-3 access-card">
+          <i class="bi bi-file-earmark-text fs-1 text-success"></i>
+          <h6 class="mt-2">Certificados</h6>
+          <a href="#">Ir al trámite →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5" id="municipio">
+    <div class="row">
+      <!-- IZQUIERDA: NOTICIAS -->
+      <div class="col-lg-8">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h4 class="section-title">NOTICIAS DESTACADAS</h4>
+          <a href="#" class="text-success">Ver todas las noticias →</a>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="card news-card">
+              <img src="./assets/imagenes/municipalidad_reunion.webp" class="card-img-top" alt="Noticia 1" />
+              <div class="card-body">
+                <p>Adultos mayores participan en actividad municipal</p>
+                <small>2 de abril de 2026</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card news-card">
+              <img src="./assets/imagenes/bomberos.webp" class="card-img-top" alt="Noticia 2" />
+              <div class="card-body">
+                <p>Cholchol cuenta con nuevo carro de Bomberos</p>
+                <small>25 de abril de 2026</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card news-card">
+              <img src="./assets/imagenes/firma_digital.webp" class="card-img-top" alt="Noticia 3" />
+              <div class="card-body">
+                <p>
+                  Cholchol habilita plataforma para realizar trámites en línea
+                </p>
+                <small>7 de mayo de 2026</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DERECHA INFO -->
+      <div class="col-lg-4 mt-4 mt-lg-0">
+        <div class="info-box text-white p-4">
+          <h5 class="mb-4">INFORMACIÓN ÚTIL</h5>
+
+          <div class="info-item">
+            <i class="bi bi-clock"></i>
+            <div>
+              <strong>Horarios de Atención</strong>
+              <p>Lunes a Viernes<br />08:30 - 14:00 hrs.</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <strong>Dirección</strong>
+              <p>José Joaquín Pérez, 449, Cholchol<br />Cholchol</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="bi bi-telephone"></i>
+            <div>
+              <strong>Teléfono</strong>
+              <p>+452 734200</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="bi bi-envelope"></i>
+            <div>
+              <strong>Correo</strong>
+              <p>oficinadepartes@municholchol.cl</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cta-section">
+    <div class="overlay"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <!-- TEXTO -->
+        <div class="col-lg-8 text-white">
+          <h5>PARTICIPA EN LOS PROYECTOS DE NUESTRA COMUNA</h5>
+          <p>
+            Tu opinión es importante para construir juntos un mejor Cholchol.
+          </p>
+          <button class="btn btn-success" aria-label="PARTICIPA AQUÍ">
+            PARTICIPA AQUÍ
+          </button>
+        </div>
+
+        <!-- REDES SOCIALES -->
+        <div class="col-lg-4 mt-4 mt-lg-0">
+          <div class="social-box p-3">
+            <h6 class="text-white mb-3">SÍGUENOS EN REDES SOCIALES</h6>
+
+            <a href="https://www.facebook.com/p/Municipalidad-de-Cholchol-100065025870874/?locale=es_LA"
+              class="btn btn-primary w-100 mb-2">
+              <i class="bi bi-facebook"></i> Facebook
+            </a>
+
+            <a href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmunicholchol_oficial%2F&is_from_rle"
+              class="btn instagram-btn w-100">
+              <i class="bi bi-instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE ACTIVIDADES -->
+  <section class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h4 class="section-title">ACTIVIDADES EN NUESTRA COMUNA</h4>
+    </div>
+
+    <div id="galeriaActividades" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#galeriaActividades" data-bs-slide-to="0" class="active"
+          aria-label="Actividad 1"></button>
+        <button type="button" data-bs-target="#galeriaActividades" data-bs-slide-to="1"
+          aria-label="Actividad 2"></button>
+        <button type="button" data-bs-target="#galeriaActividades" data-bs-slide-to="2"
+          aria-label="Actividad 3"></button>
+        <button type="button" data-bs-target="#galeriaActividades" data-bs-slide-to="3"
+          aria-label="Actividad 4"></button>
+        <button type="button" data-bs-target="#galeriaActividades" data-bs-slide-to="4"
+          aria-label="Actividad 5"></button>
+      </div>
+
+      <!-- imágenes -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <a href="https://drive.google.com/file/d/10D_KD0ZEEKFiH0hLCAVFX1qrN1MhaPI4/view" target="_blank">
+            <img src="./assets/imagenes/resultados_becas.webp" class="d-block w-100 galeria-img" alt="Actividad 1" />
+          </a>
+        </div>
+
+        <div class="carousel-item">
+          <a href="https://drive.google.com/file/d/1rUMfsMkW843WD9ttt-Y0ceBnGGbHEF1J/view" target="_blank">
+            <img src="./assets/imagenes/concurso_literario.webp" class="d-block w-100 galeria-img" alt="Actividad 2" />
+          </a>
+        </div>
+        <div class="carousel-item">
+          <a href="https://drive.google.com/file/d/1pGZL4cj4eUB6fghv1ZEz6LL71QhPtkiD/view" target="_blank">
+            <img src="./assets/imagenes/concurso_publico.webp" class="d-block w-100 galeria-img" alt="Actividad 3" />
+          </a>
+        </div>
+
+        <div class="carousel-item">
+          <img src="./assets/imagenes/retiro_ramas.webp" class="d-block w-100 galeria-img" alt="Actividad 4" />
+        </div>
+
+        <div class="carousel-item">
+          <a href="https://www.ine.gob.cl/encuestadiversidades" target="_blank">
+            <img src="./assets/imagenes/encuesta_diversidad.webp" class="d-block w-100 galeria-img" alt="Actividad 5" />
+          </a>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#galeriaActividades" data-bs-slide="prev"
+        aria-label="Actividad anterior">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#galeriaActividades" data-bs-slide="next"
+        aria-label="Actividad siguiente">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="container my-5" id="contacto">
+    <div class="row align-items-center g-4">
+      <!-- INFO -->
+      <div class="col-lg-5">
+        <div class="info-box text-white p-4 h-100">
+          <h4 class="mb-4">CONTÁCTANOS</h4>
+
+          <div class="info-item">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <strong>Dirección</strong>
+              <p>José Joaquín Pérez, 449, Cholchol</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="bi bi-telephone"></i>
+            <div>
+              <strong>Teléfono</strong>
+              <p>+452 734200</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="bi bi-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p>oficinadepartes@municholchol.cl</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULARIO -->
+      <div class="col-lg-7">
+        <div class="card shadow-sm border-0 p-4 contact-card">
+          <h4 class="section-title mb-4">ENVÍANOS UN MENSAJE</h4>
+
+          <form id="contactForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Nombre *</label>
+              <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre" required />
+              <div class="invalid-feedback">El nombre es obligatorio.</div>
+              <div class="valid-feedback">Correcto.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="correo" class="form-label">Correo electrónico *</label>
+              <input type="email" class="form-control" id="correo" placeholder="Escribe tu correo electrónico"
+                required />
+              <div class="invalid-feedback">Ingrese un correo válido.</div>
+              <div class="valid-feedback">Correcto.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="mensaje" class="form-label">Mensaje *</label>
+              <textarea class="form-control" id="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+              <div class="invalid-feedback">El mensaje es obligatorio.</div>
+              <div class="valid-feedback">Correcto.</div>
+            </div>
+            <p id="estadoFormulario" class="text-muted">
+              Completa el formulario para comunicarte con nosotros.
+            </p>
+            <button type="submit" class="btn btn-success" aria-label="Enviar">
+              Enviar
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer-main text-white pt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3">
+          <h5>Municipalidad de Cholchol</h5>
+          <p>Trabajamos cada día por un futuro mejor para nuestra comuna.</p>
+        </div>
+
+        <div class="col-lg-3">
+          <h6>ENLACES RÁPIDOS</h6>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#municipio">Municipio</a></li>
+            <li><a href="#accesos">Trámites</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h6>TRÁMITES DESTACADOS</h6>
+          <ul>
+            <li><a href="#">Permiso de circulación</a></li>
+            <li><a href="#">Patentes</a></li>
+            <li><a href="#">Becas</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h6>UBICACIÓN</h6>
+          <i class="bi bi-geo-alt"></i>
+          <p class="mt-2">José Joaquín Pérez, 449, Cholchol</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom text-center mt-4 p-3">
+      © 2026 Municipalidad de Cholchol Avanza. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- POPUP PERMISO DE CIRCULACIÓN -->
+  <div class="modal fade" id="popupPermiso" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 popup-modal">
+        <button type="button" class="btn-close popup-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+
+        <img src="./assets/imagenes/pop_up.webp" alt="Permiso de circulación" class="img-fluid rounded-top" />
+
+        <div class="p-4 text-center">
+          <a href="https://cholcholpagos.insico.cl/PermisoCirculacion" target="_blank" class="btn btn-success"
+            aria-label="Pagar ahora">
+            Pagar ahora
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS JS Y BOOTSTRAP -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="./js/formulario.js"></script>
+  <script src="./js/popup.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
